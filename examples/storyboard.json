@@ -1,0 +1,12 @@
+{
+  "type":"storyboard",
+  "audience":"New users of a reusable bottle",
+  "objective":"Demonstrate the twist-to-lock lid",
+  "references":["I1 front still — product color and lid geometry", "A1 click sample — lock cue"],
+  "duration":30,
+  "shots":[
+    {"start":0,"end":6,"action":"Establish the bottle on a slate counter","camera":"Locked wide frame","lighting":"Warm softbox left; cool slate shadows","audio":"Room tone"},
+    {"start":6,"end":21,"action":"One hand twists the lid clockwise","camera":"Slow push in without crossing the axis","lighting":"Same softbox and shadow direction","audio":"A1 click at lock, otherwise room tone"},
+    {"start":21,"end":30,"action":"Hold on the aligned lock mark","camera":"Locked detail","lighting":"Same key with a narrow highlight over the mark","audio":"Room tone fades"}
+  ]
+}
