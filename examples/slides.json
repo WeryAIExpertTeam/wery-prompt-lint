@@ -1,0 +1,10 @@
+{
+  "type": "slides",
+  "audience": "Release review committee",
+  "objective": "Choose whether to expand the cache pilot",
+  "references": ["S1 pilot report p.2 — observed p95 latency", "S2 rollout checklist p.4 — rollback threshold"],
+  "slides": [
+    {"title":"Expand the pilot only after meeting the rollback gate","layout":"takeaway","evidence":"S2 p.4; quote the threshold rather than estimating it","notes":"Name the rollout owner or mark the owner TBD."},
+    {"title":"Compare p95 under the same request mix","layout":"comparison","evidence":"S1 p.2; report milliseconds and sample window","notes":"State whether the sample covers peak traffic."}
+  ]
+}
