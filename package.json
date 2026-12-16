@@ -1,0 +1,10 @@
+{
+  "name": "wery-prompt-lint",
+  "version": "1.0.0",
+  "description": "Offline checks for slide and 30-second storyboard briefs",
+  "license": "MIT",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "bin": {"wery-prompt-lint": "bin/wery-prompt-lint.mjs"},
+  "scripts": {"test": "node bin/wery-prompt-lint.mjs --self-test"}
+}
